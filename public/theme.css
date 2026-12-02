@@ -1,0 +1,38 @@
+/* The original HoldBox reds, refined with a warmer editorial palette. */
+:root {
+  --ink: #251a1b;
+  --paper: #faf7f5;
+  --accent: #bd2937;
+  --wine: #5b1212;
+  --muted: #6f5959;
+  --line: #e7d8d5;
+  --surface: #f4edea;
+}
+
+.brand span, .footer span { color: var(--accent); }
+.bag { background: var(--wine); }
+.bag span { color: #ffe3e3; }
+.hero {
+  background: radial-gradient(ellipse at 78% 40%, #fff8f6 0%, #f0cece 58%, #e8baba 100%);
+  border: 1px solid #e4bcbc;
+}
+.hero h1 { color: var(--wine); }
+.eyebrow { color: #81232a; }
+.hero p { color: #644547; }
+.hero img { filter: drop-shadow(0 24px 16px #5b12123d); }
+.btn { background: var(--wine); border-color: var(--wine); }
+.btn.primary { background: var(--accent); color: #fff; }
+.btn.secondary { background: #fff; color: var(--wine); }
+.btn:hover { background: #781b22; color: #fff; border-color: #781b22; }
+.btn.primary:hover { background: #9e202b; }
+nav a:not(.bag):hover, .card h3 a:hover { color: var(--accent); }
+.card-media, .cart-row img { background: var(--surface); }
+.detail figure { background: #f0e0dc; }
+input, select, .filters select, .size { border-color: #cbb6b3; }
+.size[aria-pressed=true] { background: var(--wine); color: #fff; }
+.size:hover { border-color: var(--accent); }
+.notice { color: var(--muted); }
+#toast { background: var(--wine); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline-color: #ab2634;
+}
