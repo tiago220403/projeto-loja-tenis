@@ -2,6 +2,8 @@
 
 Projeto de portfólio que simula uma experiência de e-commerce de tênis, com interface responsiva e autenticação local demonstrativa.
 
+> **Versão original (2023):** [acesse o código preservado na branch `versao-original-2023`](https://github.com/tiago220403/projeto-loja-tenis/tree/versao-original-2023). O histórico original está intacto.
+
 ## Funcionalidades
 
 - Catálogo de 15 modelos com busca, filtro por marca e ordenação de preço.
